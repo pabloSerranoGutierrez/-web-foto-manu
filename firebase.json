@@ -1,0 +1,22 @@
+{
+  "hosting": {
+    "site": "fotografia-manu-esteban",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      ".claude/**",
+      "README*",
+      "*.md"
+    ],
+    "headers": [
+      {
+        "source": "assets/**",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=604800" }
+        ]
+      }
+    ]
+  }
+}
